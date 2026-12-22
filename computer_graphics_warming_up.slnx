@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="warming_up_program_1/warming_up_program_1.vcxproj" Id="1499d994-1c32-4cf1-b3d1-0aa016939298" />
+  <Project Path="warming_up_program_2/warming_up_program_2.vcxproj" Id="ce90b790-fd65-45f5-98b9-f73304331fa7" />
+  <Project Path="warming_up_program_3/warming_up_program_3.vcxproj" Id="63092ea5-59ed-49f3-b0a0-2b534ff3cd2c" />
+  <Project Path="warming_up_program_4/warming_up_program_4.vcxproj" Id="17790e2a-a372-411c-b5f0-78aa9045d910" />
+  <Project Path="warming_up_program_5/warming_up_program_5.vcxproj" Id="f24ef581-4c28-4ed7-ae6f-0d896284e4dd" />
+  <Project Path="warming_up_program_6/warming_up_program_6.vcxproj" Id="623f8238-e319-4760-b5b7-c795862c9240" />
+</Solution>
